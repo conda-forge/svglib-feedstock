@@ -1,6 +1,6 @@
 {% set name = "svglib" %}
-{% set version = "2.6.0" %}
-{% set hash = "5b8cb5ccde74b19eb5879dafe26e0046a71bef64571f4665618009fdf3757a29" %}
+{% set version = "2.6.1" %}
+{% set hash = "dcde864e6869a965d10a1f7aac37813c0fbbcc4a46e08d8ffa8bbf5d4dbaafba" %}
 
 package:
   name: {{ name }}
